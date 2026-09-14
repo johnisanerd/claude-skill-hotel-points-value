@@ -1,0 +1,31 @@
+{
+  "name": "claude-skill-hotel-points-value",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Work out what your hotel points are worth and whether to pay cash or redeem, using live cash rates from the Apify Google Hotels Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-hotel-points-value",
+      "source": "./apify-hotel-points-value",
+      "skills": "./",
+      "description": "Work out what your hotel points are worth and whether to pay cash or redeem, using live cash rates from the Apify Google Hotels Search Scraper.",
+      "keywords": [
+        "apify",
+        "google-hotels",
+        "hotel-points",
+        "points-value",
+        "rewards",
+        "travel",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
